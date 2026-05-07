@@ -1,0 +1,3 @@
+public enum Combsutible {
+    GASOLINA,DIESEL,ELECTRICIDAD,HIBIRDOS,GAS,LENIA;
+}
